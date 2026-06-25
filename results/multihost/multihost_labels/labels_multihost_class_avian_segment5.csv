@@ -1,0 +1,142 @@
+sequence_id,original_host,strain,class_label
+PV113340|human|segment5,human,A/Nevada/10/2025,True
+PQ687464|swine|segment5,swine,A/pig/OR/24-031264-004-combined/2024,True
+PQ295908|human|segment5,human,A/Antofagasta/25945/2023,True
+KJ623710|human|segment5,human,A/Pavia/07/2014(H3N2),False
+KY368151|human|segment5,human,A/Pavia/65/2016(H1N1),False
+CY079545|human|segment5,human,A/Switzerland/5165/2010(H1N1),False
+MK366472|swine|segment5,swine,A/swine/Gossau/14060-1/2011,False
+MT395366|human|segment5,human,A/Netherlands/Gent-193/2019,False
+KR732575|avian|segment5,avian,A/chicken/WestJava/SMI-PAT/2006(H5N1) strain A/chicken/WestJava/SMI-PAT/2006(H5N1),True
+KR732538|avian|segment5,avian,A/chicken/WestJava/TASIKO B/2006(H5N1) strain A/chicken/WestJava/TASIKO B/2006(H5N1),True
+KC683524|swine|segment5,swine,A/swine/Jiangsu/1/2008(H5N1),True
+HM114530|human|segment5,human,A/Vietnam/UT30408III/2005(H5N1),True
+CY036722|avian|segment5,avian,A/chicken/Vietnam/NCVD11/2005(H5N1),True
+JN588861|human|segment5,human,A/Cambodia/U0417030/2010(H5N1),True
+HQ200599|human|segment5,human,A/Cambodia/S1211394/2008(H5N1),True
+KF369215|human|segment5,human,A/Cambodia/W0526301/2012(H5N1),True
+JN588862|human|segment5,human,A/Cambodia/V0203306/2011(H5N1),True
+EU365372|avian|segment5,avian,A/chicken/Hubei/C1/2007(H9N2),True
+KF277183|human|segment5,human,A/Viet Nam/CM32/2011(H5N1),True
+KF918499|human|segment5,human,A/Cambodia/X0828324/2013(H5N1),True
+KR063688|human|segment5,human,A/Changsha/1/2014(H5N6),True
+MT510100|swine|segment5,swine,A/swine/China/RZ/2018,True
+KM028000|swine|segment5,swine,A/swine/Guangxi/592/2011(H5N1),True
+HM114538|human|segment5,human,A/Vietnam/UT30850/2005(H5N1),True
+KC683525|swine|segment5,swine,A/swine/Jiangsu/2/2009(H5N1),True
+KX808589|human|segment5,human,A/Guangdong/MZ058/2016(H9N2),True
+MT875138|human|segment5,human,A/China/A_Szuhou_GIRD01_2019/2019,True
+KU217320|human|segment5,human,A/Zhongshan/201501/2015(H9N2),True
+KP414163|human|segment5,human,A/Shenzhen/SP44/2014(H7N9),True
+KX215930|avian|segment5,avian,A/chicken/Huai'an/003/2015(H7N9),True
+KP414139|human|segment5,human,A/Shenzhen/SP-W1/2014(H7N9),True
+KP417423|human|segment5,human,A/Shenzhen/SP126/2014(H7N9),True
+KP414171|human|segment5,human,A/Shenzhen/SP48/2014(H7N9),True
+KP413233|avian|segment5,avian,A/chicken/Shenzhen/1665/2013(H7N9),True
+PQ656465|human|segment5,human,A/Yixing/805/2022,True
+KM374043|human|segment5,human,A/Zhejiang/LS01/2014(H7N9),True
+MN686730|human|segment5,human,A/wuhu/1/2014,True
+MH885513|swine|segment5,swine,A/swine/China/SPF embryonated chicken eggs/2015,True
+MN170550|human|segment5,human,A/China/LN/2017,True
+MG214213|human|segment5,human,A/WuXi/0410/2014(H7N9),True
+MG827388|human|segment5,human,A/Inner Mongolia/Tongliao29169/2017,True
+KJ195798|human|segment5,human,A/Shanghai/PD-02/2014(H7N9),True
+PV422029|avian|segment5,avian,A/chicken/Viet Nam/LBOral173LC/2022,True
+PV421797|human|segment5,human,A/Viet Nam/LBNaW173LC/2023,True
+JQ815879|swine|segment5,swine,A/swine/Yangzhou/080/2009(H6N6),True
+PV033330|human|segment5,human,A/England/0480160/2025,True
+PP334770|human|segment5,human,A/Pakistan/42Ha/2020,True
+EU399754|human|segment5,human,A/Ontario/1252/2007(H3N2),False
+DQ469999|avian|segment5,avian,A/turkey/Ontario/31232/2005(H3N2),True
+DQ469959|human|segment5,human,A/Ontario/RV1273/2005(H3N2),True
+JN683638|avian|segment5,avian,A/turkey/Ontario/FAV-3/2011(H3N2),True
+JQ290150|human|segment5,human,A/Minnesota/19/2011(H1N2),False
+PV949384|avian|segment5,avian,A/Turkey/OH/24-026950-001-original/2024,True
+KJ942691|human|segment5,human,A/Indiana/21/2012(H3N2),False
+JQ290157|human|segment5,human,A/West Virginia/06/2011(H3N2),False
+KX232478|avian|segment5,avian,A/turkey/Ontario/FAV-005-2/2016(H1N1),True
+KX232502|avian|segment5,avian,A/turkey/Manitoba/FAV-0009-2/2016(H1N1),True
+KX858570|swine|segment5,swine,A/swine/Ohio/A01894414/2016(H1N1),False
+MF045347|swine|segment5,swine,A/swine/Iowa/A01782230/2016(H1N1),False
+KX232494|avian|segment5,avian,A/turkey/Ontario/FAV-006-10/2016(H1N1),True
+MH546996|avian|segment5,avian,A/turkey/Missouri/16-009707-1/2016,True
+MW169940|swine|segment5,swine,A/swine/Italy/363738/2019,False
+MK072935|swine|segment5,swine,A/swine/Missouri/A02169073/2018,False
+MW772540|swine|segment5,swine,A/swine/Brazil/056-19-4/2018,False
+MZ088218|swine|segment5,swine,A/swine/France/17-190072/2019,False
+MW362721|swine|segment5,swine,A/swine/Belgium/Gent-53/2019,False
+OQ588284|swine|segment5,swine,A/swine/Ohio/OH19-3370/2019,False
+MT233603|swine|segment5,swine,A/swine/Illinois/A02478609/2019,False
+PP339451|swine|segment5,swine,A/swine/Italy/IZSLER-15152/2024,False
+PQ650645|swine|segment5,swine,A/swine/England/PO36038-2/2024,False
+PV572282|avian|segment5,avian,A/Turkey/MO/25-006433-002-original/2025,True
+PQ115670|swine|segment5,swine,A/swine/Denmark/19-50292-1/2019,False
+PP331792|swine|segment5,swine,A/swine/Spain/05165-1/2020,False
+MZ088306|swine|segment5,swine,A/swine/France/22-200108/2020,False
+PP411100|swine|segment5,swine,A/swine/Wisconsin/A02861936/2023,False
+MT823549|swine|segment5,swine,A/swine/Ohio/A02479043/2020,False
+MW830426|swine|segment5,swine,A/swine/Indiana/A01812310/2020,False
+MW579261|swine|segment5,swine,A/swine/Missouri/A01104146/2020,False
+MZ088986|swine|segment5,swine,A/swine/France/44-200095/2020,False
+MZ089338|swine|segment5,swine,A/swine/France/80-200094/2020,False
+LC719640|swine|segment5,swine,A/swine/Tottori/B34/2020,False
+MZ088242|swine|segment5,swine,A/swine/France/22-190096/2019,False
+PQ193691|swine|segment5,swine,A/swine/Denmark/20-3114-3/2020,False
+MW308839|swine|segment5,swine,A/swine/Indiana/A02524436/2020,False
+OR728933|swine|segment5,swine,A/swine/Kansas/A02861399/2023,False
+PP647213|swine|segment5,swine,A/swine/Iowa/A02862121/2023,False
+OR786041|swine|segment5,swine,A/swine/Georgia/23TOSU0147/2023,False
+MW000532|swine|segment5,swine,A/swine/Minnesota/A02245569/2020,False
+MT379039|swine|segment5,swine,A/swine/France/49_180161/2018,False
+MK302146|swine|segment5,swine,A/swine/France/53-180028-2/2018,False
+MZ089258|swine|segment5,swine,A/swine/France/72-190071/2019,False
+MH156544|swine|segment5,swine,A/swine/Ohio/A01354347/2018,False
+MW169974|swine|segment5,swine,A/swine/Italy/60023/2019,False
+MN200989|swine|segment5,swine,A/swine/New South Wales/M18-14573-16/2018,False
+MT379015|swine|segment5,swine,A/swine/France/43-180020/2018,False
+MN630429|swine|segment5,swine,A/swine/Illinois/A02478540/2019,False
+MW830696|swine|segment5,swine,A/swine/Iowa/A02524671/2020,False
+MW308791|swine|segment5,swine,A/swine/North Carolina/A02245572/2020,False
+LC778460|swine|segment5,swine,(H1N1) A/swine/Miyazaki/344/2018,False
+MW169966|swine|segment5,swine,A/swine/Italy/81938/2019,False
+PQ116318|swine|segment5,swine,A/swine/Denmark/21-25161-4/2021,False
+MK367320|swine|segment5,swine,A/swine/Graben/21362-2/2015,False
+KU323238|swine|segment5,swine,A/swine/Italy/161692/2015(H1N1),False
+KU323166|swine|segment5,swine,A/swine/Italy/23721/2015(H1N1),False
+MH785055|swine|segment5,swine,A/swine/France/57-140136/2014,False
+KP019637|swine|segment5,swine,A/swine/Illinois/A01492501/2014(H1N1),False
+CY245972|swine|segment5,swine,A/swine/Saskatchewan/SD0121/2015(H1N1),False
+KP003962|swine|segment5,swine,A/swine/Illinois/A01490609/2014(H1N1),False
+OR861586|human|segment5,human,A/England/234600203/2023,False
+OQ252796|human|segment5,human,A/Michigan/UOM10047284024/2022,False
+OQ737190|avian|segment5,avian,A/Turkey/Indiana/OH21-8185/2021,True
+PP265083|avian|segment5,avian,A/turkey/North Carolina/24-002528-001/2024,True
+HQ728111|swine|segment5,swine,A/swine/Taiwan/CH-1204/2009(H1N1),True
+KR701703|swine|segment5,swine,A/swine/North Carolina/A01076213/2010(H1N1),True
+KM028040|swine|segment5,swine,A/swine/Guangxi/2504/2011(H1N1),True
+PQ208169|avian|segment5,avian,A/chicken/Queretaro/5-01/2019,True
+CY207056|swine|segment5,swine,A/swine/Colombia/M1445/2015(H1N1),False
+CY207048|swine|segment5,swine,A/swine/Colombia/M1484/2015(H1N1),False
+KR701034|swine|segment5,swine,A/swine/Hungary/S137/2013(H1N1),False
+JF714101|swine|segment5,swine,A/swine/QC/3974-5/2009(H1N1),False
+GQ332644|swine|segment5,swine,A/New York/1682-WC_RG1/2009(H1N1),False
+JF915187|swine|segment5,swine,A/California/04/2009(H1N1),False
+CY053646|swine|segment5,swine,A/swine/4/Mexico/2009(H1N1),False
+GQ866227|avian|segment5,avian,A/turkey/Chile/28317-6504-3/2009(H1N1),True
+KM029624|swine|segment5,swine,A/swine/Hong Kong/3065/2010(H1N1),False
+JN375138|swine|segment5,swine,A/swine/Guangdong/106/2009(H1N1),False
+GQ288373|swine|segment5,swine,A/Fuzhou/01/2009(H1N1),False
+KM027520|swine|segment5,swine,A/swine/Guangdong/NS274/2011(H1N1),False
+JQ253794|swine|segment5,swine,A/swine/Norway/02_11342/2009(H1N1),False
+KU976874|swine|segment5,swine,A/swine/Mexico/AVX58/2013(H1N1),False
+KM028008|swine|segment5,swine,A/swine/Guangxi/NS1585/2011(H1N1),False
+KP765775|human|segment5,human,A/HuNan/01/2014(H3N2),False
+MG928432|swine|segment5,swine,A/swine/Florida/UF-1/2017,False
+MN608554|swine|segment5,swine,A/swine/Michigan/A02478737/2019,False
+OQ588092|swine|segment5,swine,A/swine/Ohio/OH19-10103/2019,False
+MW911601|swine|segment5,swine,A/swine/Guatemala/MM-160/2013,False
+ON850248|swine|segment5,swine,A/swine/Hong Kong/4137/2014,False
+LC644999|swine|segment5,swine,A/swine/Zambia/51/2018,False
+PX409679|swine|segment5,swine,A/swine/OH/OH23-2203/2023,False
+PV949024|avian|segment5,avian,A/Turkey/MO/25-000081-001-original/2024,True
+PX589470|swine|segment5,swine,A/swine/Karaganda/36/2024,False

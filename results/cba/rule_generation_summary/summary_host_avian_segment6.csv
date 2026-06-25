@@ -1,0 +1,2 @@
+host,segment,class_col,max_length,min_support,min_confidence,n_train_sequences,n_train_positive,n_train_negative,n_train_columns,n_frequent_itemsets,n_class_itemsets,n_all_rules,n_filtered_class_rules,hmine_seconds,rule_generation_seconds,rules_path
+avian,6,avian=True,2,0.2,0.8,105,40,65,1122,328619,418,408068,22,8.905548572540283,4.850350618362427,/home/mi/ponzej97/master_thesis_pandemic_influenza/results/cba/cba_rules/host_avian_seg6_maxlen2_supp0.2_conf0.8_cba_rules.csv

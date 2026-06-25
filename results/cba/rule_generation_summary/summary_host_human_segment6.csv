@@ -1,0 +1,2 @@
+host,segment,class_col,max_length,min_support,min_confidence,n_train_sequences,n_train_positive,n_train_negative,n_train_columns,n_frequent_itemsets,n_class_itemsets,n_all_rules,n_filtered_class_rules,hmine_seconds,rule_generation_seconds,rules_path
+human,6,human=True,2,0.2,0.8,105,96,9,939,402258,939,561389,932,10.770996332168579,7.008544445037842,/home/mi/ponzej97/master_thesis_pandemic_influenza/results/cba/cba_rules/host_human_seg6_maxlen2_supp0.2_conf0.8_cba_rules.csv

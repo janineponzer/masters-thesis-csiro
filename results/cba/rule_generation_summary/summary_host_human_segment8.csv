@@ -1,0 +1,2 @@
+host,segment,class_col,max_length,min_support,min_confidence,n_train_sequences,n_train_positive,n_train_negative,n_train_columns,n_frequent_itemsets,n_class_itemsets,n_all_rules,n_filtered_class_rules,hmine_seconds,rule_generation_seconds,rules_path
+human,8,human=True,3,0.3,0.8,105,94,11,285,1077850,18277,4214586,18062,28.936986684799194,40.96428632736206,/home/mi/ponzej97/master_thesis_pandemic_influenza/results/cba/cba_rules/host_human_seg8_maxlen3_supp0.3_conf0.8_cba_rules.csv
